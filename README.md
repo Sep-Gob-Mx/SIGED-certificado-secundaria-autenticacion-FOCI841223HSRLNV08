@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-FOCI841223HSRLNV08
+FOCI841223HSRLNV08
